@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>這是我的個人作品集 - My Portfolio</title>
+    <style>
+        /* 預設簡約風 CSS */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; line-height: 1.6; }
+        header { background-color: #007BFF; color: white; padding: 1rem; text-align: center; }
+        nav { background-color: #333; padding: 0.5rem; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; }
+        nav li { margin: 0 1rem; }
+        nav a { color: white; text-decoration: none; }
+        section { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+        .item { background: white; border-radius: 8px; padding: 1rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        img, video { max-width: 100%; height: auto; border-radius: 4px; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; }
+        @media (max-width: 768px) { nav ul { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>玩轉!玩轉%$@*! / Welcome to My Portfolio</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">首頁 / Home</a></li>
+            <li><a href="#gallery">作品 / Gallery</a></li>
+            <li><a href="#about">關於我 / About</a></li>
+            <li><a href="#contact">聯絡 / Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <h2>介紹 / Introduction</h2>
+        <p>我是玩轉松，專注台灣風景攝影。這裡展示我的最新影音作品，隨時歡迎回訪！ / I'm disporting-Song, focusing on Taiwan landscape photography. Explore my latest video and photo works!</p>
+    </section>
+    <section id="gallery">
+        <h2>勵志集 / Gallery</h2>
+        <div class="gallery">
+            <div class="item">
+                <img src="https://thumbs2.imgbox.com/89/76/zIEMevk3_t.jpg" alt="成功哲理/Success Philosophy">
+                <h3>成功哲理 / Success Philosophy</h3>
+                <p>這張圖提醒我們要原諒他人，放下怨恨。 / This image reminds us to forgive others and let go of grudges.</p>
+            </div>
+            <div class="item">
+                <video controls width="300">
+                    <source src="your-video.mp4" type="video/mp4">
+                    您的瀏覽器不支援影片。
+                </video>
+                <h3>影音1 / Video 1</h3>
+                <p>描述文字：這是我的短片，主題是城市生活。 / Description: This is my short video about city life.</p>
+            </div>
+            <!-- 加更多項目：複製<div class="item">並替換內容 -->
+        </div>
+    </section>
+    <section id="about">
+        <h2>關於我 / About Me</h2>
+        <p>我是玩轉松，來自彰化，熱愛用相機捕捉生活瞬間。聯絡我：worksine@gmail.com / I am disporting-Song from Zhanghua, capturing life's moments with my camera. Contact: worksine@gmail.com</p>
+    </section>
+    <section id="contact">
+        <h2>聯絡我 / Contact</h2>
+        <p><a href="mailto:worksine@gmail.com">發送郵件 / Send Email</a></p>
+    </section>
+    <footer>
+        <p>&copy; 2025 玩轉松. All rights reserved.</p>
+    </footer>
+</body>
+</html>
